@@ -1,0 +1,8 @@
+br.com.williamfranco.synchealthapp-pngs-0 /home/william-franco/Documentos/new-github-projects/kotlin-apps/SyncHealth/SyncHealthApp/app/build/generated/res/pngs/debug
+br.com.williamfranco.synchealthapp-updated_navigation_xml-1 /home/william-franco/Documentos/new-github-projects/kotlin-apps/SyncHealth/SyncHealthApp/app/build/generated/updated_navigation_xml/debug
+br.com.williamfranco.synchealthapp-packageDebugResources-2 /home/william-franco/Documentos/new-github-projects/kotlin-apps/SyncHealth/SyncHealthApp/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+br.com.williamfranco.synchealthapp-packageDebugResources-3 /home/william-franco/Documentos/new-github-projects/kotlin-apps/SyncHealth/SyncHealthApp/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+br.com.williamfranco.synchealthapp-debug-4 /home/william-franco/Documentos/new-github-projects/kotlin-apps/SyncHealth/SyncHealthApp/app/build/intermediates/merged_res/debug/mergeDebugResources
+br.com.williamfranco.synchealthapp-debug-5 /home/william-franco/Documentos/new-github-projects/kotlin-apps/SyncHealth/SyncHealthApp/app/src/debug/res
+br.com.williamfranco.synchealthapp-main-6 /home/william-franco/Documentos/new-github-projects/kotlin-apps/SyncHealth/SyncHealthApp/app/src/main/res
+gradleHome-0 /tmp/cursor-sandbox-cache/75e7affbae3bdb69251d9d9d0efa9aab/gradle

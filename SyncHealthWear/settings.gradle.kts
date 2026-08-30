@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "SyncHealthWear"
 include(":app")
+includeBuild("../SyncHealthProtocol")

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="testRunner" value="CHOOSE_PER_TEST" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/SyncHealthApp" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/SyncHealthApp" />
+            <option value="$PROJECT_DIR$/SyncHealthApp/app" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="testRunner" value="CHOOSE_PER_TEST" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/SyncHealthWear" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/SyncHealthWear" />
+            <option value="$PROJECT_DIR$/SyncHealthWear/app" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="testRunner" value="CHOOSE_PER_TEST" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/SyncHealthProtocol" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/SyncHealthProtocol" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>

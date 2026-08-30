@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.williamfranco.synchealthapp.src.utils.GoalProgressCalculatorTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-08-30T22:52:01.343Z" hostname="william-franco" time="0.001">
+  <properties/>
+  <testcase name="progressPercent_returnsCorrectValue" classname="br.com.williamfranco.synchealthapp.src.utils.GoalProgressCalculatorTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

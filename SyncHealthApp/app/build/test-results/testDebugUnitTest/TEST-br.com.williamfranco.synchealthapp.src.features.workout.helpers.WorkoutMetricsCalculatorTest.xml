@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.williamfranco.synchealthapp.src.features.workout.helpers.WorkoutMetricsCalculatorTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-08-30T22:52:01.329Z" hostname="william-franco" time="0.011">
+  <properties/>
+  <testcase name="mergeSession_keepsPhoneGpsSource" classname="br.com.williamfranco.synchealthapp.src.features.workout.helpers.WorkoutMetricsCalculatorTest" time="0.01"/>
+  <testcase name="preferredGpsSource_returnsPhoneWhenAvailable" classname="br.com.williamfranco.synchealthapp.src.features.workout.helpers.WorkoutMetricsCalculatorTest" time="0.0"/>
+  <testcase name="mergeDistance_prefersPhoneGps" classname="br.com.williamfranco.synchealthapp.src.features.workout.helpers.WorkoutMetricsCalculatorTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

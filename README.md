@@ -1,6 +1,86 @@
 # SyncHealth
 
-Under construction.
+App de saúde/fitness nativo Android (Kotlin) com **dois deployables independentes** — phone e Wear OS — sincronizados **somente via Bluetooth Low Energy (BLE GATT)**.
+
+## Stack
+
+| Camada | Tecnologias |
+|--------|-------------|
+| Protocol | Kotlin Serialization, Coroutines — contrato wire BLE |
+| App (phone) | Jetpack Compose, MVVM, Koin, Room, BLE GATT client |
+| Wear | Wear Compose, Health Services, sensores, BLE GATT server |
+| JDK | **21** (todos os projetos) |
+
+## Arquitetura
+
+Três projetos Gradle **independentes** (cada um com seu próprio `gradlew`), no estilo [VirtualBank](../VirtualBank/):
+
+| Projeto | Papel | Analogia VirtualBank |
+|---------|-------|----------------------|
+| [SyncHealthProtocol](SyncHealthProtocol/) | Modelos, `SyncEvent`, UUIDs, codec JSON | OpenAPI / contrato da API |
+| [SyncHealthApp](SyncHealthApp/) | Client GATT, gráficos, metas, GPS | VirtualBankApp |
+| [SyncHealthWear](SyncHealthWear/) | Server GATT, sensores, treino ativo | VirtualBankBackend (lado servidor) |
+
+App e Wear **não dependem um do outro em compile-time** — apenas do protocolo via `includeBuild("../SyncHealthProtocol")`. A comunicação runtime é **exclusivamente BLE**.
+
+Organização interna de cada app: **feature-first + MVVM + DIP + IoC (Koin)**.
+
+## Pré-requisitos
+
+- JDK 21
+- Android Studio
+- Dispositivo/emulador phone + relógio Wear OS (para testar sync BLE)
+
+## SyncHealthProtocol
+
+```bash
+cd SyncHealthProtocol
+./gradlew test
+```
+
+Contrato wire compartilhado — veja [README](SyncHealthProtocol/README.md).
+
+## SyncHealthApp (phone)
+
+```bash
+cd SyncHealthApp
+./gradlew :app:testDebugUnitTest
+# ./gradlew :app:assembleDebug
+```
+
+Client BLE, Room, gráficos e GPS opcional — veja [README](SyncHealthApp/README.md).
+
+## SyncHealthWear
+
+```bash
+cd SyncHealthWear
+./gradlew :app:compileDebugKotlin
+# ./gradlew :app:assembleDebug
+```
+
+Server BLE, sensores e treino ativo — veja [README](SyncHealthWear/README.md).
+
+## CI (GitHub Actions)
+
+A cada push, **3 workflows em paralelo**:
+
+| Workflow | Projeto | Comando |
+|----------|---------|---------|
+| `synchealth-protocol-ci.yml` | SyncHealthProtocol | `./gradlew test` |
+| `synchealth-app-ci.yml` | SyncHealthApp | `./gradlew :app:testDebugUnitTest` |
+| `synchealth-wear-ci.yml` | SyncHealthWear | `./gradlew :app:compileDebugKotlin` |
+
+Build de APK permanece comentado nos workflows de App e Wear.
+
+## Estrutura do repositório
+
+```
+SyncHealth/
+├── SyncHealthProtocol/    # contrato BLE
+├── SyncHealthApp/         # app phone
+├── SyncHealthWear/        # app Wear OS
+└── README.md
+```
 
 ## Examples of commits
 
@@ -21,7 +101,6 @@ git add . && git commit -m ":test_tube: Added test functionality xyz." && git pu
 git add . && git commit -m ":construction_worker: Building in progress." && git push
 git add . && git commit -m ":construction_worker: Added CI build system." && git push
 ```
-
 
 ## License
 

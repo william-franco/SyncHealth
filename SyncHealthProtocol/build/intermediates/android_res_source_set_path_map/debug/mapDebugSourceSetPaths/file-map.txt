@@ -1,0 +1,9 @@
+br.com.williamfranco.synchealth.protocol-pngs-0 /home/william-franco/Documentos/new-github-projects/kotlin-apps/SyncHealth/SyncHealthProtocol/build/generated/res/pngs/debug
+br.com.williamfranco.synchealth.protocol-updated_navigation_xml-1 /home/william-franco/Documentos/new-github-projects/kotlin-apps/SyncHealth/SyncHealthProtocol/build/generated/updated_navigation_xml/debug
+br.com.williamfranco.synchealth.protocol-mergeDebugResources-2 /home/william-franco/Documentos/new-github-projects/kotlin-apps/SyncHealth/SyncHealthProtocol/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
+br.com.williamfranco.synchealth.protocol-mergeDebugResources-3 /home/william-franco/Documentos/new-github-projects/kotlin-apps/SyncHealth/SyncHealthProtocol/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
+br.com.williamfranco.synchealth.protocol-debug-4 /home/william-franco/Documentos/new-github-projects/kotlin-apps/SyncHealth/SyncHealthProtocol/build/intermediates/merged_res/debug/mergeDebugResources
+br.com.williamfranco.synchealth.protocol-debug-5 /home/william-franco/Documentos/new-github-projects/kotlin-apps/SyncHealth/SyncHealthProtocol/build/intermediates/packaged_res/debug/packageDebugResources
+br.com.williamfranco.synchealth.protocol-debug-6 /home/william-franco/Documentos/new-github-projects/kotlin-apps/SyncHealth/SyncHealthProtocol/src/debug/res
+br.com.williamfranco.synchealth.protocol-main-7 /home/william-franco/Documentos/new-github-projects/kotlin-apps/SyncHealth/SyncHealthProtocol/src/main/res
+gradleHome-0 /tmp/cursor-sandbox-cache/75e7affbae3bdb69251d9d9d0efa9aab/gradle
